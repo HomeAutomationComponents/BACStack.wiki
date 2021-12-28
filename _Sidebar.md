@@ -1,4 +1,4 @@
-1. General 
+1. [General](https://github.com/HomeAutomationComponents/OOCP/wiki/General) 
 2. [Objectstructure](https://github.com/HomeAutomationComponents/OOCP/wiki/Objectstructure)
 3. Identifier 
 4. Systemlibrary \
