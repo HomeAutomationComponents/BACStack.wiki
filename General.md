@@ -5,4 +5,5 @@ In common this project was started for having cloud free smart home components, 
 which can be integrate at Loxone and FHEM. \
 Unfortunately I couldn't find anything comparable at the time and therefore I had to work out my own concept. 
 
-in this chapter i would like to give an introduction to the project. 
+In this chapter i would like to give an introduction to the project. 
+
