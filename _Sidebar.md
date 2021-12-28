@@ -1,5 +1,5 @@
 1. General 
-2. Objectstructur 
+2. [Objectstructure](https://github.com/HomeAutomationComponents/OOCP/wiki/Objectstructure)
 3. Identifier 
 4. Systemlibrary \
 4.1 Dictionary \
