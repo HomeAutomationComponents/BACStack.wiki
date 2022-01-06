@@ -38,7 +38,7 @@ Index of object.
 ## Propertietype_Type "Ppt_Type" (D)
 Objecttype of object.
 
-## Propertietype_Name "Ppt_Name" (D)
+## Propertietype_Name "Ppt_Name" (W/D)
 Name of object.\
 Attention:
 * Some object names are not changeable (see Propertietype_Config)
@@ -51,7 +51,7 @@ B'LivR'Sens'T\
 B'LivR'Sens = Name off application or module (if module is application)\
 T = Name of inputoutputobject
 
-## Propertietype_Description "Ppt_Descrip" (D)
+## Propertietype_Description "Ppt_Descrip" (W/D)
 Description of object.
 
 ## Propertietype_State "Ppt_State" (D)
@@ -65,64 +65,66 @@ Attention:
 Formate:\
 DD:MM:YYY mm.hh.ss
 
-## Propertietype_UpdateInterval "Ppt_UpIntv" (D)
+## Propertietype_UpdateInterval "Ppt_UpIntv" (W/D)
 Updateinvtervall in seconds of Presentvalue.\
 Attention:
 * Only for input objects
 * Only effects if Propertietype_COVIncrement is zero or does not exist
 * Defaultvalue 60 seconds
 
-## Propertietype_COVIncrement "Ppt_COVImnt" (D)
+## Propertietype_COVIncrement "Ppt_COVImnt" (W/D)
 Change of value increment of Presentvalue.\
 Attention:
 * Only for input objects
 * If its zero and Propertietype_UpdateInterval is zero every change of value will be transmitted!!!
 * Defaultvalue 0
 
-## Propertietype_PresentValue "Ppt_PrVal" (D)
+## Propertietype_PresentValue "Ppt_PrVal" (W/D)
 Presentvalue of object.\
 Attention:
 * Only for inputoutput objects
+* Only writeable for output objects
 
 ## Propertietype_FeedbackValue "Ppt_FbVal" (O)
 Feedbackvalue of object.\
 Attention:
 * Only for output objects
 
-## Propertietype_ReplacementValue "Ppt_ReplVal" (O)
+## Propertietype_ReplacementValue "Ppt_ReplVal" (W/O)
 fehlt noch nutzen!
 
-## Propertietype_Units "Ppt_Units" (D)
+## Propertietype_Units "Ppt_Units" (W/D)
 Unit of the presentvalue.\
 Attention:
 * Only for inputoutput objects
 
-## Propertietype_Offset "Ppt_Offset" (D)
+## Propertietype_Offset "Ppt_Offset" (W/D)
 Offset of the presentvalue.\
 Attention:
 * Only for analoginput objects
 
-## Propertietype_Min "Ppt_Min" (O)
+## Propertietype_Min "Ppt_Min" (W/O)
 Mininmum value of the presentvalue.\
 Attention:
 * Only for analoginput/analogvalue objects
 
-## Propertietype_Max "Ppt_Max" (O)
+## Propertietype_Max "Ppt_Max" (W/O)
 Maximum value of the presentvalue.\
 Attention:
 * Only for analoginput/analogvalue objects
 
-## Propertietype_Resolution "Ppt_Reslt" (O)
+## Propertietype_Resolution "Ppt_Reslt" (W/O)
 Resolution of the presentvalue.\
 Attention:
 * Only for analoge objects
 
-## Propertietype_Polarity "Ppt_Polarity" (O)
+## Propertietype_Polarity "Ppt_Polarity" (W/O)
 Polarity of the presentvalue.\
 Attention:
 * Only for binary objects
 
-## Propertietype_IO "Ppt_IO" (O)
+## Propertietype_IO "Ppt_IO" (W/O)
 Pin/channel of the presentvalue.\
 Attention:
 * Only for inputoutput objects
+* Only changeable if its configured
