@@ -4,7 +4,7 @@
 4. Systemlibrary \
 4.1 Dictionary \
 4.1.1. Objects\
-4.1.1. [Properties](https://github.com/HomeAutomationComponents/OOCP/wiki/Properties)
+4.1.1. [Properties](https://github.com/HomeAutomationComponents/OOCP/wiki/Properties)\
 4.2 System \
 4.3 OOCP 
 5. Modulelibrary\
